@@ -266,6 +266,19 @@ py -3.14 scripts\update_readme_media.py
 - **No affiliation & Terms of Service:** Independent project, **not affiliated with or endorsed by Wellfound or Apollo.io**. Using automation on your accounts is at your own risk and subject to each platform's Terms of Service. Validate pattern-guessed emails and follow applicable privacy/outreach laws.
 - **Security & Contributing:** Report security bugs privately via [`SECURITY.md`](SECURITY.md). See [`CONTRIBUTING.md`](CONTRIBUTING.md) and [`CHANGELOG.md`](CHANGELOG.md).
 
-### License
+## 👩‍💻 About the Developer
 
-[MIT License](LICENSE) — Copyright (c) 2026 Atul Sharma.
+**Janhavi Sonar**  
+Computer Science Engineering Student  
+Dr. D. Y. Patil Technical Campus, Talegaon Dabhade
+
+I'm an aspiring software developer interested in building practical applications and exploring new technologies. I enjoy working on software projects that solve real-world problems and improve productivity.
+
+### Connect With Me
+
+- 💼 **LinkedIn:** [Janhavi Sonar](https://www.linkedin.com/in/janhavi-nitin-sonar-605134384/)
+- 💻 **GitHub:** [janhavisonar552-dot](https://github.com/janhavisonar552-dot)
+
+---
+
+⭐ If you find this repository interesting, consider giving it a star!
