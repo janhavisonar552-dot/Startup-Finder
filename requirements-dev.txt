@@ -1,0 +1,4 @@
+# Developer tools only; not shipped in the exe.
+-c requirements-lock.txt
+ruff==0.17.7
+pip-audit==2.10.1

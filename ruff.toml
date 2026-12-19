@@ -1,0 +1,7 @@
+target-version = "py314"
+line-length = 100
+extend-exclude = ["build", "dist"]
+
+[lint.per-file-ignores]
+# pytest asserts are how the tests check things.
+"**/tests/**" = ["S101"]

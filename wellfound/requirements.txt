@@ -1,0 +1,9 @@
+# Runtime dependencies for the startup discovery agent.
+# Python 3.11+ (developed and tested against 3.14).
+#
+# httpx and python-dotenv are required. Playwright is optional: it powers the
+# visible-browser collector and the manual capture helper (tools/browser_capture.py),
+# not normal imports/exports. The desktop app installs the root requirements.txt.
+playwright>=1.49
+httpx>=0.27
+python-dotenv>=1.0

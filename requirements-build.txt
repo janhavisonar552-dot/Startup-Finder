@@ -1,0 +1,2 @@
+# Only needed to build the Windows app folder and installer.
+pyinstaller>=6.22

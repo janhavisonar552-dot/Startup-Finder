@@ -1,0 +1,9 @@
+{
+  "include": ["app", "Apollo/apollo_tool", "wellfound/startup_agent"],
+  "exclude": ["**/__pycache__", "**/.venv"],
+  "extraPaths": [".", "Apollo", "wellfound"],
+  "venvPath": ".",
+  "venv": ".venv",
+  "pythonVersion": "3.14",
+  "typeCheckingMode": "basic"
+}

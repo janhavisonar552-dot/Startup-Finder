@@ -1,0 +1,47 @@
+name: Bug report
+description: Something in Startup Finder does not work as it should
+labels: [bug]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Thanks for reporting. Please remove real names, emails, API keys and tokens from
+        anything you paste here.
+  - type: textarea
+    id: what
+    attributes:
+      label: What happened
+      description: What did you do, what did you expect, and what happened instead?
+    validations:
+      required: true
+  - type: textarea
+    id: steps
+    attributes:
+      label: Steps to reproduce
+      placeholder: |
+        1. Set New startups to 5
+        2. Press Start run
+        3. ...
+    validations:
+      required: true
+  - type: input
+    id: version
+    attributes:
+      label: App version
+      placeholder: "1.0.0"
+    validations:
+      required: true
+  - type: dropdown
+    id: mode
+    attributes:
+      label: Email step
+      options:
+        - Apollo in the browser
+        - Apollo API key
+        - Emails turned off
+  - type: textarea
+    id: log
+    attributes:
+      label: Log lines
+      description: The last lines of %LOCALAPPDATA%\Startup Finder\logs\app.log, with personal data removed.
+      render: text
