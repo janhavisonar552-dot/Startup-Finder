@@ -267,14 +267,12 @@ py -3.14 scripts\update_readme_media.py
 - **Security & Contributing:** Report security bugs privately via [`SECURITY.md`](SECURITY.md). See [`CONTRIBUTING.md`](CONTRIBUTING.md) and [`CHANGELOG.md`](CHANGELOG.md).
 
 <<<<<<< HEAD
-## 👩‍💻 About the Developer
 
-=======
 ---
 
 ## 👩‍💻 About the Developer
 
->>>>>>> d102747 (Add developer information to README)
+
 **Janhavi Sonar**  
 Computer Science Engineering Student  
 Dr. D. Y. Patil Technical Campus, Talegaon Dabhade
